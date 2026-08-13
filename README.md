@@ -8,6 +8,10 @@ Soy una persona **talentosa, apasionada y muy dedicada** a todo lo que hago. Me 
 
 Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Aprendo rápido, soy responsable y siempre intento dar el 100 % de mí**, especialmente en mis estudios y en mi formación como futura ingeniera civil.
 
+<p align="center">
+  <img src="./logo.png" width="700">
+</p>
+
 ## 💡 Sobre mí
 
 * 🏗️ Estudiante de **Ingeniería Civil**
@@ -23,5 +27,7 @@ Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Apren
 ## ❤️ Un poquito más sobre mí
 
 Soy una persona **alegre, cooperativa y positiva**. Me gusta disfrutar lo que hago y enfrentar los retos con buena actitud. Para mí, no se trata solamente de hacer las cosas bien, sino también de ponerles **dedicación, pasión y una sonrisa**.
+
+Fuera de mis estudios, me encantan los **tigres blancos 🐯**, los **perros salchicha 🐶** y algún día me encantaría tener uno. También me gusta mucho **Bogotá**, salir a caminar, trotar y disfrutar del deporte.
 
 ### 🌷 Aprendiendo, creciendo y disfrutando cada paso del camino.
