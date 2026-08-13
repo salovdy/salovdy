@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Estudiante de Ingeniería Civil · Apasionada · Comprometida · Siempre aprendiendo</strong>
+  <strong>Estudiante de Ingeniería Industrial · Apasionada · Comprometida · Siempre aprendiendo</strong>
 </p>
 
 ---
@@ -16,7 +16,7 @@ Tengo 19 años y actualmente curso sexto semestre de **Ingeniería Industrial  e
 
 Soy una persona **talentosa, apasionada y muy dedicada** a todo lo que hago. Me gusta ponerle **amor, entusiasmo y una sonrisa** a cada proyecto, reto o actividad que realizo. Creo que hacer las cosas con una buena actitud hace que el proceso sea mucho más especial.
 
-Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Aprendo rápido, soy responsable y siempre intento dar el 100 % de mí**, especialmente en mis estudios y en mi formación como futura ingeniera civil.
+Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Aprendo rápido, soy responsable y siempre intento dar el 100 % de mí**, especialmente en mis estudios y en mi formación como futura ingeniera Industrial.
 
 ---
 
@@ -25,7 +25,7 @@ Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Apren
 <table>
   <tr>
     <td>🏗️</td>
-    <td>Estudiante de <strong>Ingeniería Civil</strong></td>
+    <td>Estudiante de <strong>Ingeniería Industrial</strong></td>
   </tr>
   <tr>
     <td>📚</td>
