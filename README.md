@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Salome Dalaya Rincón Duarte
 
-### 🏗️ Estudiante de Ingeniería Civil | 6.º semestre | Universidad Santo Tomás
+### 🏗️ Estudiante de Ingeniería Industrial  | 6.º semestre | Universidad Santo Tomás
 
 <p align="center">
   <img src="./logo.png" width="700">
@@ -12,7 +12,7 @@
 
 ---
 
-Tengo 19 años y actualmente curso sexto semestre de **Ingeniería Civil en la Universidad Santo Tomás**. Me considero una persona **alegre, divertida, comprometida y cooperativa**, siempre dispuesta a aprender y a dar lo mejor de mí.
+Tengo 19 años y actualmente curso sexto semestre de **Ingeniería Industrial  en la Universidad Santo Tomás**. Me considero una persona **alegre, divertida, comprometida y cooperativa**, siempre dispuesta a aprender y a dar lo mejor de mí.
 
 Soy una persona **talentosa, apasionada y muy dedicada** a todo lo que hago. Me gusta ponerle **amor, entusiasmo y una sonrisa** a cada proyecto, reto o actividad que realizo. Creo que hacer las cosas con una buena actitud hace que el proceso sea mucho más especial.
 
