@@ -70,13 +70,3 @@ Soy una persona **alegre, cooperativa y positiva**. Me gusta disfrutar lo que ha
 Fuera de mis estudios, me encantan los **tigres blancos 🐯**, los **perros salchicha 🐶** y algún día me encantaría tener uno. También me gusta mucho **Bogotá**, salir a caminar, trotar y disfrutar del deporte.
 
 ---
-
-## 🌷 Mi filosofía
-
-<p align="center">
-  <i>"Hacer todo con amor, dar lo mejor de mí y nunca dejar de aprender."</i>
-</p>
-
-<p align="center">
-  <strong>Aprendiendo · Creciendo · Disfrutando cada paso del camino</strong>
-</p>
