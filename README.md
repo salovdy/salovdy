@@ -67,6 +67,5 @@ Me gusta trabajar en equipo, aprender de los demás y aportar mis ideas. **Apren
 
 Soy una persona **alegre, cooperativa y positiva**. Me gusta disfrutar lo que hago y enfrentar los retos con buena actitud. Para mí, no se trata solamente de hacer las cosas bien, sino también de ponerles **dedicación, pasión y una sonrisa**.
 
-Fuera de mis estudios, me encantan los **tigres blancos 🐯**, los **perros salchicha 🐶** y algún día me encantaría tener uno. También me gusta mucho **Bogotá**, salir a caminar, trotar y disfrutar del deporte.
 
 ---
